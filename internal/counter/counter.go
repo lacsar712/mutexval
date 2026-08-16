@@ -9,7 +9,7 @@ type Counter struct {
 }
 
 // Inc increments the counter.
-func (c Counter) Inc() {
+func (c *Counter) Inc() {
 	c.Lock()
 	c.n++
 	c.Unlock()
